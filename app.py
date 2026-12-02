@@ -104,7 +104,8 @@ sample_data = pd.DataFrame({
 
 col1, col2 = st.columns([2, 1])
 with col1:
-    uploaded_file = st.file_uploader("📂 कस्टमर लिस्ट अपलोड करें (CSV या Excel)", type=["csv", "xlsx"])
+    uploaded_file = st.file_uploader("📂 कस्टमर लिस्ट अपलोड करें (CSV या Excel)")
+
 with col2:
     st.write("लिस्ट का सही फॉर्मेट यहाँ से डाउनलोड करें:")
     st.download_button(
